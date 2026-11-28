@@ -5,16 +5,20 @@ After the "beta" build was leaked by Axel Gembe, years of painstaking work by va
 
 This standalone modification aimed to provide a vertical slice of the game prior to the plot being rewritten in late 2002. Changes were made based on original ideas, focusing on the logic, meaning, and various sources such as Raising the Bar, developer interviews and documentaries.
 
-The build of Source engine here is from 2003 with LeakNet patches, so expect crashes.
-Gameplay arranged chronologically according to old story plot.
-Contains the prototype of Garry’s Mod (the "Danger Ted Construction Set" map).
+- The build of Source engine here is from 2003 with LeakNet patches, so expect crashes.
+- Gameplay arranged chronologically according to old story plot.
+- Contains the prototype of Garry’s Mod (the "Danger Ted Construction Set" map).
 
 ## Disclaimer
 Half-Life 2: 2002 Edition is not pretending to be the full restoration or any sort of it. Consider it compressed HL2 2002 experience as it, probably, could be, with some fun gameplay.
 
 Please note that the mod uses assets from the Mega Build project, and I encourage you to play it.
-For a better understanding of what you should expect, please take the time to read the "README" file in the game folder.
+For a better understanding of what you should expect, **please take the time to read the "README" file** in the game folder.
 
 All future releases since 1.1 will be featured **exclusively on Boosty for free**, but any donations is highly appreciated.
 
-[![Watch the video](https://img.youtube.com/vi/oZ1ZbNen5Go/maxresdefault.jpg)](https://youtu.be/oZ1ZbNen5Go)
+[**Download from Boosty**](https://boosty.to/arthurasta96/posts/35b88195-0158-4fae-8994-1643139b4caf)
+
+## 1.1 Release Trailer
+
+[![Watch the trailer](https://img.youtube.com/vi/oZ1ZbNen5Go/maxresdefault.jpg)](https://youtu.be/oZ1ZbNen5Go)
