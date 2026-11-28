@@ -1,10 +1,20 @@
-# Half-Life 2 2002 Edition
+# Half-Life 2: 2002 Edition
 
-Have you ever heard about the cut content of Half-Life 2? Do you know how much of it was actually cut? What if I told you that the original story was waaayyy longer, richer, and darker? So interesting. But may I guess — you've already know it, right?
+## What's this?
+After the "beta" build was leaked by Axel Gembe, years of painstaking work by various authors resulted in a gameplay versions of 2002 E3 demo levels with addition of some story maps.
 
-Back in 2003, during the development of HL2, a man stole the source code, which was later discovered to be playable. The dedicated community of fans came to learn that up until September 2002, Valve had a completely different storyline known as the "Old Story". Due to constant changes in the old story, some chapters were either added or completely removed. The maps underwent numerous revisions, with many of them still unfinished or lacking proper logical order.
+This standalone modification aimed to provide a vertical slice of the game prior to the plot being rewritten in late 2002. Changes were made based on original ideas, focusing on the logic, meaning, and various sources such as Raising the Bar, developer interviews and documentaries.
 
-Therefore, I have decided to take the liberty of assembling the best leaked maps available (part of them from the canceled E3 2002) and fixing them before delivering them to you. Consider it like a polished story kind of mappack.
+The build of Source engine here is from 2003 with LeakNet patches, so expect crashes.
+Gameplay arranged chronologically according to old story plot.
+Contains the prototype of Garry’s Mod (the "Danger Ted Construction Set" map).
 
-Here's you can find the latest version available.
-For a better understanding of what you should expect, please take the time to read the "Important" file.
+## Disclaimer
+Half-Life 2: 2002 Edition is not pretending to be the full restoration or any sort of it. Consider it compressed HL2 2002 experience as it, probably, could be, with some fun gameplay.
+
+Please note that the mod uses assets from the Mega Build project, and I encourage you to play it.
+For a better understanding of what you should expect, please take the time to read the "README" file in the game folder.
+
+All future releases since 1.1 will be featured exclusively on Boosty for free, but any donations is highly appreciated.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oZ1ZbNen5Go?si=xbdkdRiwpUzBFikH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
